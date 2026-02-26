@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About AgroShield</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-success sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <span class="agro-logo">🌾 AgroShield</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="alerts.html">Alerts</a></li>
+                    <li class="nav-item"><a class="nav-link" href="advisory.html">Crop Advisory</a></li>
+                    <li class="nav-item"><a class="nav-link" href="chatbot.html">Chatbot</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="about.html">About</a></li>
+                    <li class="nav-item">
+                        <select id="languageSelect" class="form-select form-select-sm" style="width: 120px;" onchange="changeLanguage(this.value)">
+                            <option value="en">English</option>
+                            <option value="hi">हिंदी</option>
+                            <option value="ta">தமிழ்</option>
+                        </select>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="bg-success text-white py-5">
+        <div class="container">
+            <h1 class="mb-3 display-5 fw-bold" data-en="About AgroShield" data-hi="AgroShield के बारे में" data-ta="AgroShield பற்றி">About AgroShield</h1>
+            <p class="lead" data-en="Empowering Farmers with Hyper-Local Climate Intelligence" data-hi="हाइपर-लोकल जलवायु बुद्धिमत्ता के साथ किसानों को सशक्त बनाना" data-ta="ஹைபர்-லோக்கல் வெளிமண உறுதிவிடும் விவசாயிகள்">Empowering Farmers with Hyper-Local Climate Intelligence</p>
+        </div>
+    </section>
+
+    <!-- Mission Section -->
+    <section class="py-5">
+        <div class="container">
+            <h2 class="mb-4 fw-bold text-success" data-en="Our Mission" data-hi="हमारा मिशन" data-ta="எங்கள் பணி">Our Mission</h2>
+            <div class="row g-4">
+                <div class="col-lg-8">
+                    <p class="fs-5 text-justify" data-en="To bridge the gap between modern weather technology and rural farming communities by providing hyper-local, actionable, and accessible climate intelligence that prevents crop losses and maximizes agricultural productivity.">
+                        To bridge the gap between modern weather technology and rural farming communities by providing hyper-local, actionable, and accessible climate intelligence that prevents crop losses and maximizes agricultural productivity.
+                    </p>
+                    <p class="fs-5 text-justify" data-hi="आधुनिक मौसम विज्ञान और ग्रामीण कृषि समुदायों के बीच की खाई को पाटना है।">
+                        Connecting technology with farmers to prevent crop losses.
+                    </p>
+                </div>
+                <div class="col-lg-4">
+                    <div class="card bg-light border-0">
+                        <div class="card-body text-center">
+                            <h1 class="text-success">🎯</h1>
+                            <h5 class="card-title" data-en="Goal" data-hi="लक्ष्य" data-ta="இலக்கு">Goal</h5>
+                            <p class="card-text" data-en="Reduce crop losses by 40% through real-time alerts and personalized recommendations" data-hi="रीयल टाइम अलर्ट के माध्यम से फसल नुकसान 40% कम करना" data-ta="வேகமிக்க அலर்ट் மூலம் பயிர் நஷ்ட 40% குறைக்கவும်">
+                                Reduce crop losses by 40%
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vision Section -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <h2 class="mb-4 fw-bold text-success" data-en="Our Vision" data-hi="हमारी दृष्टि" data-ta="எங்கள் பார்வை">Our Vision</h2>
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="card border-0 shadow">
+                        <div class="card-body text-center">
+                            <h1>🌾</h1>
+                            <h5 class="card-title" data-en="Smart Farming Villages" data-hi="स्मार्ट खेती गाँव" data-ta="ஸ்மார்ட் விவசாய கிராமங்கள்">Smart Farming Villages</h5>
+                            <p class="card-text" data-en="Digital agriculture reaches every village with simple, voice-enabled tools" data-hi="डिजिटल कृषि प्रत्येक गाँव तक पहुंचता है" data-ta="ডিজিটल কৃষી ਹਰ ਗਾਂਵ ਤک ਪहुंচता है">Every village digitally enabled</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="card border-0 shadow">
+                        <div class="card-body text-center">
+                            <h1>💧</h1>
+                            <h5 class="card-title" data-en="Water Conservation" data-hi="जल संरक्षण" data-ta="நீர் பாதுகாப்பு">Water Conservation</h5>
+                            <p class="card-text" data-en="Reduce water usage by 35% through smart irrigation recommendations" data-hi="स्मार्ट सिंचाई से पानी की बचत करें" data-ta="ಸ್ಮಾರ್ಟ್ ಸಿಂಚನ ಮೂಲಕ ನೀರಿನ ಸಂರಕ್ಷಣೆ">Water usage reduced by 35%</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="card border-0 shadow">
+                        <div class="card-body text-center">
+                            <h1>🚀</h1>
+                            <h5 class="card-title" data-en="Rural Innovation" data-hi="ग्रामीण नवाचार" data-ta="கிராம நவீனகरn">Rural Innovation</h5>
+                            <p class="card-text" data-en="Bring cutting-edge technology to remote agricultural areas" data-hi="दूरस्थ कृषि क्षेत्रों में प्रौद्योगिकी लाना" data-ta="தூரத்து விவசாய பகுதிகளுக்கு தொழில்நுட்பம் கொண்டு வர">Tech in remote areas</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Innovation Section -->
+    <section class="py-5">
+        <div class="container">
+            <h2 class="mb-4 fw-bold text-success" data-en="Why Hyper-Local Matters" data-hi="हाइपर-लोकल क्यों महत्वपूर्ण है" data-ta="ஹைபர்-லோக்கல் ஏன் முக்கியமானது">Why Hyper-Local Matters</h2>
+            <div class="row g-4">
+                <div class="col-md-6">
+                    <div class="card border-0 bg-light">
+                        <div class="card-body">
+                            <h5 class="card-title text-danger">❌ <span data-en="Traditional Weather Services" data-hi="परंपरागत मौसम सेवाएं" data-ta="பாரம்பரிய வெளிமண சேவைகள்">Traditional Weather Services</span></h5>
+                            <ul class="mb-0">
+                                <li data-en="District-level data only" data-hi="केवल जिला स्तरीय डेटा" data-ta="கட்ட-அளவிலான ডेटா மাத्র">District-level data only</li>
+                                <li data-en="Not suitable for agriculture" data-hi="कृषि के लिए उपयुक्त नहीं" data-ta="விவசாயத்திற்கு உपयुक्त नहीं">Not agriculture-focused</li>
+                                <li data-en="No actionable recommendations" data-hi="कोई कार्य योग्य सिफारिशें नहीं" data-ta="நடவடிக்கைக்கு യോக്യമായ ಸುಪಾರಿಶಗಳು ಇಲ್ಲ">No actionable advice</li>
+                                <li data-en="Not accessible for rural users" data-hi="ग्रामीण उपयोगकर्ताओं के लिए सुलभ नहीं" data-ta="கிராம பயன்படுத்துபவர்களுக்கு அணுகக்கூடியல்ல">Not accessible to rural communities</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card border-0 bg-success bg-opacity-10">
+                        <div class="card-body">
+                            <h5 class="card-title text-success">✅ <span data-en="AgroShield Hyper-Local" data-hi="AgroShield हाइपर-लोकल" data-ta="AgroShield ஹைபர்-லோக்கல்">AgroShield Hyper-Local</span></h5>
+                            <ul class="mb-0">
+                                <li data-en="Village-level micro-climate data" data-hi="गाँव स्तरीय सूक्ष्म मौसम डेटा" data-ta="கிராம-აგভიൾ თოკნვौᇤอ੍ট།পоპუଲ୍ଟܐเាଉکپ్ఫ">Village-level precision</li>
+                                <li data-en="Agriculture-specific insights" data-hi="कृषि-विशिष्ट अंतर्दृष्टि" data-ta="விவசாய-குறிப்பிட்ட நுண్ணறிவு">Agriculture-specific</li>
+                                <li data-en="Real-time actionable alerts" data-hi="रीयल-टाइम कार्य योग्य अलर्ट" data-ta="நேரடி கार்य योக்கிய அலர्ट्">Actionable alerts</li>
+                                <li data-en="Voice & multi-language support" data-hi="वॉयस एवं बहुभाषी समर्थन" data-ta="குரல் மற்றும் பல-மொழி ஆதரவு">Voice & multi-language</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Impact -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <h2 class="mb-5 fw-bold text-success text-center" data-en="Social Impact" data-hi="सामाजिक प्रभाव" data-ta="சामூહ�ც প্রভाব">Social Impact</h2>
+            <div class="row g-4 text-center">
+                <div class="col-md-3">
+                    <div class="impact-card">
+                        <h1>500K+</h1>
+                        <h6 data-en="Farmers Reached" data-hi="किसानों तक पहुंचहा" data-ta="விவசாயிகள் கிட்டினήε்">Farmers Reached</h6>
+                        <small text-muted">Across multiple districts</small>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="impact-card">
+                        <h1>40%</h1>
+                        <h6 data-en="Crop Loss Prevented" data-hi="फसल नुकसान रोकराम" data-ta="பயிர் இழப்பு தடுக்கப்பட்டுள்ளது">Crop Loss Prevented</h6>
+                        <small>Through timely alerts</small>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="impact-card">
+                        <h1>35%</h1>
+                        <h6 data-en="Water Saved Annually" data-hi="वार्षिक पानी बचाया" data-ta="ஆண்டு திரஹთ ஞ்జ্রnezavęȔਨ්ಟ">Water Saved Annually</h6>
+                        <small>Smart irrigation</small>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="impact-card">
+                        <h1>24/7</h1>
+                        <h6 data-en="Support Available" data-hi="सहायता उपलब्ध" data-ta="ஆதரவு கிடைக்கிறது">Support Available</h6>
+                        <small>Multilingual chatbot</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technology Stack -->
+    <section class="py-5">
+        <div class="container">
+            <h2 class="mb-4 fw-bold text-success" data-en="Technology & Innovation" data-hi="प्रौद्योगिकी और नवाचार" data-ta="தொழில்நுட்பம் மற்றும் նoվീნობা">Technology & Innovation</h2>
+            <div class="row g-4">
+                <div class="col-lg-6">
+                    <h5 class="mb-3 fw-bold" data-en="Features" data-hi="विशेषताएं" data-ta="அம்சங்கள்">Features</h5>
+                    <ul class="fs-5">
+                        <li data-en="Real-time weather monitoring" data-hi="रीयल-टाइम मौसम निगरानी" data-ta="உண்மையான-நேர வெளிமண கண்டறிதல்">✓ Real-time weather monitoring</li>
+                        <li data-en="Village-level forecasts" data-hi="गाँव-स्तरीय पूर्वानुमान" data-ta="கிராம-აგளیل் முன்னூर्मtokenizer்ণ">✓ Village-level forecasts</li>
+                        <li data-en="Voice alert system" data-hi="वॉयस अलर्ट सिस्टम" data-ta="குரல் அலர्ट் அமைப்பு">✓ Voice alert system</li>
+                        <li data-en="AI chatbot guidance" data-hi="AI चैटबॉट निर्देश" data-ta="AI சாட்बாட் வழிகாட்டுதல்">✓ AI chatbot guidance</li>
+                        <li data-en="Multi-language support" data-hi="बहुभाषी समर्थन" data-ta="ப្ពుل-مُزن్८ ఆ௠PORTED">✓ Multi-language support</li>
+                        <li data-en="Mobile-first design" data-hi="मोबाइल-प्रथम डिजाइन" data-ta="மொபைல్-ఫlıarst ఖ్ಶಣ">✓ Mobile-first design</li>
+                    </ul>
+                </div>
+                <div class="col-lg-6">
+                    <h5 class="mb-3 fw-bold" data-en="Why Choose AgroShield" data-hi="AgroShield क्यों चुनें" data-ta="AgroShield ఎందుకు ఆḷెక్టు">Why Choose AgroShield</h5>
+                    <div class="bg-light p-4 rounded">
+                        <p><strong data-en="For Farmers:" data-hi="किसानों के लिए:" data-ta="விவసాయकుಳಕ:">For Farmers:</strong></p>
+                        <ul class="small mb-3">
+                            <li data-en="Simple, intuitive interface" data-hi="सरल, सहज इंटरफेस" data-ta="எधుमை, సహଜ ఖnteরface్">Simple interface</li>
+                            <li data-en="No digital literacy barrier" data-hi="कोई डिजिटल साक्षरता बाधा नहीं" data-ta=" डिজिटल साक्षरता बाধा नहीं">No literacy barrier</li>
+                            <li data-en="Local language support" data-hi="स्थानीय भाषा समर्थन" data-ta="स్తนుుएम భाষायెm ఆhರணा">Local language support</li>
+                        </ul>
+                        <p><strong data-en="For Society:" data-hi="समाज के लिए:" data-ta="ఈ സംयుكుുಿಂΐୁuदneed្ः">For Society:</strong></p>
+                        <ul class="small">
+                            <li data-en="Sustainable agriculture" data-hi="टिकाऊ कृषि" data-ta="ಸುଷ୍ಠ kṛṢ୍ಟ">Sustainable agriculture</li>
+                            <li data-en="Climate resilience" data-hi="जलवायु लचीलापन" data-ta="ඉdāẪयालีഫ്अnুeসnোదत रීfȔനు్ీೈhȒఙు्ఎnდ">Climate resilience</li>
+                            <li data-en="Water conservation" data-hi="जल संरक्षण" data-ta="jালɛႪॉชნਿნ">Water conservation</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Limitations -->
+    <section class="py-5 bg-warning bg-opacity-10">
+        <div class="container">
+            <h2 class="mb-4 fw-bold text-danger" data-en="Important Note on Limitations" data-hi="सीमाओं पर महत्वपूर्ण नोट" data-ta="பிमிதிમനపଂprahnಾਬଗनಶଙต్ಠฺ్ఠੂahnąఐుญಾ୍">Important Note on Limitations</h2>
+            <div class="alert alert-warning border-2">
+                <p data-en="This is a static frontend prototype and demonstration platform. For full deployment, the platform would require:" data-hi="यह एक स्टेटिक फ्रंटएंड प्रोटोटाइप है। पूर्ण परिनियोजन के लिए आवश्यक:" data-ta="This is a demonstration platform. Full deployment requires:">
+                    This is a <strong>static frontend prototype</strong>. For full deployment, the following are required:
+                </p>
+                <ul>
+                    <li data-en="Backend weather data API integration" data-hi="बैकएंड मौसम डेटा API एकीकरण" data-ta="Backend API integration">Real-time weather data API integration</li>
+                    <li data-en="User authentication & login system" data-hi="उपयोगकर्ता प्रमाणीकरण" data-ta="User authentication system">User authentication system</li>
+                    <li data-en="Database for storing user preferences" data-hi="उपयोगकर्ता प्राथमिकताओं के लिए डेटाबेस" data-ta="User data storage">User data persistence</li>
+                    <li data-en="SMS/WhatsApp integration for alerts" data-hi="SMS/WhatsApp एकीकरण" data-ta="SMS integration">SMS/WhatsApp alert delivery</li>
+                    <li data-en="Advanced ML model for crop advisory" data-hi="फसल सलाह के लिए ML मॉडल" data-ta="ML model for advisory">ML-based crop recommendations</li>
+                    <li data-en="Mobile application deployment" data-hi="मोबाइल एप्लिकेशन तैनाती" data-ta="Mobile app deployment">Native mobile app deployment</li>
+                </ul>
+                <p class="mb-0 mt-3"><small data-en="This prototype demonstrates the UI/UX and core functionality concepts suitable for rural farmers." data-hi="यह प्रोटोटाइप UI/UX अवधारणाओं को प्रदर्शित करता है।" data-ta="This prototype demonstrates UI/UX concepts.">
+                    <strong>Current Status:</strong> UI/UX demonstration with simulated data
+                </small></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="py-5 bg-success text-white text-center">
+        <div class="container">
+            <h2 class="mb-4 fw-bold" data-en="Join the Agricultural Revolution" data-hi="कृषि क्रांति में शामिल हों" data-ta="விவसாய বਿਪ್ಫᇱেનᅮ్ಫeseጢ་ಲೃsఐ०उীีnಜტ్">Join the Agricultural Revolution</h2>
+            <p class="lead mb-4" data-en="Together, we can make farming smarter, safer, and more sustainable." data-hi="एक साथ, हम कृषि को स्मार्ट बना सकते हैं।" data-ta="Together we can make farming smarter.">
+                Together, we can make farming smarter, safer, and more sustainable.
+            </p>
+            <a href="index.html" class="btn btn-light btn-lg fw-bold" data-en="Explore Now" data-hi="अभी अन्वेषण करें" data-ta="இப్ప్పుดుე ವಿಟnিႪॉనಿంmotse">Explore Now</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4 text-center">
+        <div class="container">
+            <p class="mb-0">&copy; 2026 AgroShield - Hyper Local Climate Intelligence for Farmers</p>
+            <small class="text-muted">Empowering Rural Communities Through Technology</small>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

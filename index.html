@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgroShield - Hyper Local Climate Intelligence for Farmers</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-success sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <span class="agro-logo">🌾 AgroShield</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="alerts.html">Alerts</a></li>
+                    <li class="nav-item"><a class="nav-link" href="advisory.html">Crop Advisory</a></li>
+                    <li class="nav-item"><a class="nav-link" href="chatbot.html">Chatbot</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item">
+                        <select id="languageSelect" class="form-select form-select-sm" style="width: 120px;" onchange="changeLanguage(this.value)">
+                            <option value="en">English</option>
+                            <option value="hi">हिंदी</option>
+                            <option value="ta">தமிழ்</option>
+                        </select>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section text-white text-center py-5" style="background: linear-gradient(135deg, #2ecc71 0%, #27ae60 100%); min-height: 500px; display: flex; align-items: center;">
+        <div class="container">
+            <h1 class="display-4 fw-bold mb-3" data-en="Protect Your Crops with Hyper Local Climate Alerts" data-hi="अपनी फसलों को हाइपर-लोकल जलवायु अलर्ट से बचाएं" data-ta="உங்கள் பயிர்களை ஹைபர் லোகல் காலிம ஜனக்குறிப்புகளுடன் பாதுகாக்கவும்">
+                Protect Your Crops with Hyper Local Climate Alerts
+            </h1>
+            <p class="lead mb-4" data-en="Village-level micro weather alerts with voice guidance" data-hi="गाँव-स्तरीय सूक्ष्म मौसम अलर्ट और वॉयस निर्देश" data-ta="கிராம-স்தர நूனிய வெளிமண அலர्ट் மற்றும் குரல் வழிகாட்டுதல்">
+                Village-level micro weather alerts with voice guidance
+            </p>
+            <div class="d-flex gap-3 justify-content-center flex-wrap">
+                <a href="alerts.html" class="btn btn-light btn-lg fw-bold" data-en="View Alerts" data-hi="अलर्ट देखें" data-ta="அலர्ட் பார்க்கவும்">View Alerts</a>
+                <a href="advisory.html" class="btn btn-warning btn-lg fw-bold" data-en="Get Crop Advice" data-hi="फसल सलाह लें" data-ta="பயிர் ஆலோசனை பெறுங்கள்">Get Crop Advice</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problem Section -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5 fw-bold text-success" data-en="The Problem Farmers Face Daily" data-hi="किसानों के सामने दैनिक समस्याएं" data-ta="விவசாயிகள் தினமும் சந்திக்கும் சிக்கல்">
+                The Problem Farmers Face Daily
+            </h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body text-center">
+                            <div class="problem-icon">⛈️</div>
+                            <h5 class="card-title" data-en="Sudden Rain Damage" data-hi="अचानक बारिश की क्षति" data-ta="திடீர் மழை சேதம்">Sudden Rain Damage</h5>
+                            <p class="card-text" data-en="Crops get damaged due to unexpected rainfall and poor drainage management" data-hi="अप्रत्याशित बारिश से फसलें नष्ट हो जाती हैं" data-ta="எதிர்பாராத மழையால் பயிர்கள் சேதமாகின்றன">
+                                Crops get damaged due to unexpected rainfall
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body text-center">
+                            <div class="problem-icon">💧</div>
+                            <h5 class="card-title" data-en="Over-Irrigation" data-hi="अधिक सिंचाई" data-ta="அளவுக்கு அதிகமான நீர்ப்பாசனம்">Over-Irrigation</h5>
+                            <p class="card-text" data-en="Water is wasted during rainy conditions due to lack of real-time weather data" data-hi="बारिश के मौसम में पानी बर्बाद हो जाता है" data-ta="மழையின் போது நீர் வ낷வங்களுகிறது">
+                                Water wasted during rainy conditions
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <div class="card-body text-center">
+                            <div class="problem-icon">📱</div>
+                            <h5 class="card-title" data-en="No Accessible Alerts" data-hi="कोई सुलभ अलर्ट नहीं" data-ta="அணுகக்கூடிய அலर்ट் இல்லை">No Accessible Alerts</h5>
+                            <p class="card-text" data-en="Village-level weather data not accessible for illiterate or elderly farmers" data-hi="गाँव स्तर के डेटा निरक्षर किसानों के लिए अनुपलब्ध" data-ta="கிராம அளவிலான தரவு கிடைக்கவில்லை">
+                                No village-level digital alerts
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Core Features Section -->
+    <section class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5 fw-bold text-success" data-en="AgroShield Features" data-hi="AgroShield की विशेषताएं" data-ta="AgroShield-ின் அம்சங்கள்">
+                AgroShield Features
+            </h2>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="feature-card card border-0 shadow h-100">
+                        <div class="card-body">
+                            <h5 class="card-title text-success">🌧️ <span data-en="Hyper Local Rain Alert" data-hi="हाइपर-लोकल बारिश अलर्ट" data-ta="ஹைபர்-லோக்கல் மழை அலர्ट्">Hyper Local Rain Alert</span></h5>
+                            <p class="card-text" data-en="Get alerts specific to your village, not just district level" data-hi="अपने गाँव के लिए अलर्ट पाएं" data-ta="உங்கள் கிராமத்திற்கான அலர्ट्கள் பெறுங்கள்">Get alerts specific to your village</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="feature-card card border-0 shadow h-100">
+                        <div class="card-body">
+                            <h5 class="card-title text-success">🔥 <span data-en="Heat & Drought Alert" data-hi="गर्मी और सूखा अलर्ट" data-ta="வெப்பபோக்கு மற்றும் வறட்சி அலர्ट्">Heat & Drought Alert</span></h5>
+                            <p class="card-text" data-en="Know when to increase irrigation during hot seasons" data-hi="गर्मी के दौरान सिंचाई बढ़ाएं" data-ta="வெப்ப கால இல்ல சிறு வளைத்திற ஒப்பு முறை">Know when to increase irrigation</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="feature-card card border-0 shadow h-100">
+                        <div class="card-body">
+                            <h5 class="card-title text-success">💨 <span data-en="Strong Wind Warning" data-hi="तेज हवा की चेतावनी" data-ta="வலுவான காற்று எச்சரிக்கை">Strong Wind Warning</span></h5>
+                            <p class="card-text" data-en="Protect crops from wind damage and lodging issues" data-hi="तेज हवा से फसलों को सुरक्षित रखें" data-ta="வலுவான காற்றில் இருந்து பயிர்களை பாதுகாக்கவும்">Protect crops from wind damage</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="feature-card card border-0 shadow h-100">
+                        <div class="card-body">
+                            <h5 class="card-title text-success">💧 <span data-en="Crop Water Recommendation" data-hi="फसल जल सिफारिश" data-ta="பயிர் நீர் பரிந்துரை">Crop Water Recommendation</span></h5>
+                            <p class="card-text" data-en="Know exact water needs for your crops based on weather and soil" data-hi="मौसम के आधार पर सिंचाई की जानकारी" data-ta="வானிலை அடிப்படையில் நீர் தேவை తెలుసుకోండి">Know exact water needs for crops</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="feature-card card border-0 shadow h-100">
+                        <div class="card-body">
+                            <h5 class="card-title text-success">🔊 <span data-en="Voice Alert System" data-hi="वॉयस अलर्ट प्रणाली" data-ta="குரல் அலர्ट् அமைப்பு">Voice Alert System</span></h5>
+                            <p class="card-text" data-en="Hear alerts in your language - perfect for illiterate farmers" data-hi="अपनी भाषा में अलर्ट सुनें" data-ta="உங்கள் மொழியில் அலர्ट் கேட்கவும்">Hear alerts in your language</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="feature-card card border-0 shadow h-100">
+                        <div class="card-body">
+                            <h5 class="card-title text-success">🤖 <span data-en="Farmer AI Chatbot" data-hi="किसान AI चैटबॉट" data-ta="விவசாயி AI சாட்பாட்">Farmer AI Chatbot</span></h5>
+                            <p class="card-text" data-en="Ask questions about farming in your local language" data-hi="अपनी भाषा में कृषि प्रश्न पूछें" data-ta="உங்கள் மொழியில் விவசாய கேள்விகள் கேளுங்கள்">Ask farming questions instantly</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Live Simulation Section -->
+    <section class="py-5 bg-info bg-opacity-10">
+        <div class="container">
+            <h2 class="text-center mb-5 fw-bold text-success" data-en="Live Weather Simulation" data-hi="लाइव मौसम सिमुलेशन" data-ta="நேரடி வெளிமண வகையான">
+                Live Weather Simulation
+            </h2>
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <div class="card border-0 shadow-lg">
+                        <div class="card-body">
+                            <h5 class="card-title text-success mb-4">📍 <span data-en="Village: Example Village" data-hi="गाँव: उदाहरण गाँव" data-ta="கிராமம்: உதாரணம் கிராமம்">Village: Example Village</span></h5>
+                            
+                            <div class="row mb-3">
+                                <div class="col-md-4 text-center border-end">
+                                    <div class="weather-stat">
+                                        <div class="weather-value text-danger fw-bold" style="font-size: 2.5rem;">35°C</div>
+                                        <div class="weather-label" data-en="Temperature" data-hi="तापमान" data-ta="வெப்பநிலை">Temperature</div>
+                                    </div>
+                                </div>
+                                <div class="col-md-4 text-center border-end">
+                                    <div class="weather-stat">
+                                        <div class="weather-value text-primary fw-bold" style="font-size: 2.5rem;">82%</div>
+                                        <div class="weather-label" data-en="Humidity" data-hi="नमी" data-ta="ஈரப்பதம்">Humidity</div>
+                                    </div>
+                                </div>
+                                <div class="col-md-4 text-center">
+                                    <div class="weather-stat">
+                                        <div class="weather-value text-warning fw-bold" style="font-size: 2.5rem;">75%</div>
+                                        <div class="weather-label" data-en="Rain Chance" data-hi="बारिश की संभावना" data-ta="மழைக்கான வாய்ப்பு">Rain Chance</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <hr>
+
+                            <div class="alert alert-warning alert-dismissible fade show" role="alert">
+                                <h6 class="alert-heading">⚠️ <span data-en="URGENT ALERT" data-hi="तत्काल चेतावनी" data-ta="அவசர எச்சரிக்கை">URGENT ALERT</span></h6>
+                                <p class="mb-0" data-en="Heavy rain expected in next 4 hours. Do not apply fertilizer. Reduce irrigation now." data-hi="अगले 4 घंटों में भारी बारिश की संभावना है। अभी सिंचाई कम करें। खाद न डालें।" data-ta="அடுத்த 4 மணிநேரத்தில் கனமான மழை நிறை. இப்போது நீர்ப்பாசனம் குறைக்கவும். சாம விதைக்க வேண்டாம்.">
+                                    Heavy rain expected in next 4 hours. Do not apply fertilizer. Reduce irrigation now.
+                                </p>
+                                <button class="btn btn-sm btn-warning" onclick="playVoiceAlert('Heavy rain expected in next 4 hours. Do not apply fertilizer. Reduce irrigation now.')">
+                                    🔊 <span data-en="Play Voice Alert" data-hi="वॉयस अलर्ट बजाएं" data-ta="குரல் அலர्ट் பிளே செய்யவும்">Play Voice Alert</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-5 bg-success text-white text-center">
+        <div class="container">
+            <h2 class="mb-4 fw-bold" data-en="Ready to Protect Your Crops?" data-hi="अपनी फसलें सुरक्षित करने के लिए तैयार?" data-ta="உங்கள் பயிர்களைப் பாதுகாக்க தயாரா?">
+                Ready to Protect Your Crops?
+            </h2>
+            <p class="lead mb-4" data-en="Get started with real-time micro-climate alerts today" data-hi="आज ही शुरुआत करें - रीयल टाइम अलर्ट पाएं" data-ta="இன்றே தொடங்கவும் - நேரடி அலர्ट்கள் பெறுங்கள்">
+                Get started with real-time micro-climate alerts today
+            </p>
+            <button class="btn btn-light btn-lg fw-bold" onclick="document.location='alerts.html'" data-en="View Live Alerts" data-hi="लाइव अलर्ट देखें" data-ta="நேரடி அலர्ட் பார்க்கவும்">
+                View Live Alerts
+            </button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4 text-center">
+        <div class="container">
+            <p class="mb-0">&copy; 2026 AgroShield - Hyper Local Climate Intelligence for Farmers</p>
+            <small class="text-muted">Empowering Rural Communities Through Technology</small>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
